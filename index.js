@@ -35,9 +35,9 @@ async function getListInfo(url) {
 
 	const films = []
 	while (true) {
-		$('.film-detail-content').each((i, el) => {
+		$('.list-detailed-entry').each((i, el) => {
 			const title = $(el).find('h2 > a').text().trim()
-			const year = parseInt($(el).find('h2 .metadata').text().trim())
+			const year = parseInt($(el).find('.releasedate > a').text().trim())
 			films.push({
 				title, year
 			})
